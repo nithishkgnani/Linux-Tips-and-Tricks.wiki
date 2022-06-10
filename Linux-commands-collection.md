@@ -33,6 +33,23 @@ Do a reboot.
     Select the package unattended-upgrades again.  
 [Source](https://unix.stackexchange.com/questions/374748/ubuntu-update-error-waiting-for-unattended-upgr-to-exit) 
 
+#### Ubuntu Software: Unable to install "_PACKAGE_": snap "_PACKAGE_" has "install-snap" change in progress
+Snap is probably still working on something in the background (or at least it thinks so). 
+Open a terminal and run `snap changes` so see a list of ongoing changes.
+
+    $ snap changes
+    ID   Status  Spawn               Ready  Summary
+    ...
+    110  Doing   today at 13:09 IST  -      Install "code" snap from "latest/stable" channel
+    ...
+
+You can abort ongoing change(s):
+
+    sudo snap abort 110
+
+Then you should be able to successfully install the package through the software center, or through the command line using `snap install PACKAGE_NAME`.  
+[Source](https://askubuntu.com/a/1029123)
+
 ## Tips and Tricks
 
 #### Tell GRUB to reboot into Windows only for the next reboot  
