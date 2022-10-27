@@ -17,4 +17,4 @@ A collection of tips, tricks, solutions, hacks that may or may not be easily fou
 * [SCP](https://github.com/nithishkgnani/Linux-Tips-and-Tricks/wiki/SSH_VNC_Remote-Systems#scp)
 
 ### [Networking](https://github.com/nithishkgnani/Linux-Tips-and-Tricks/wiki/Networking)
-* [ARP}(https://github.com/nithishkgnani/Linux-Tips-and-Tricks/wiki/Networking#arp)
+* [ARP](https://github.com/nithishkgnani/Linux-Tips-and-Tricks/wiki/Networking#arp)
