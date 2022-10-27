@@ -3,7 +3,7 @@ _**Warning:**_ Do not try any of these unless you know what exactly you intend t
 ## ARP
 
 ### manipulating ARP timeout  
-* To see what your current ARP timeout is (default is 60 seconds)
+* To see what your current ARP timeout is (default is 60 seconds)  
 `cat /proc/sys/net/ipv4/neigh/ethX/gc_stale_time`  
 * To change the ARP timeout  
 `echo _timeout_ > /proc/sys/net/ipv4/neigh/_ethX_/gc_stale_time`  
