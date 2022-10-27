@@ -11,5 +11,5 @@ Here _timeout_ is the new value (in seconds)of ARP timeout. Change the _ethX_ to
 
 ### Static ARP table entries
 To avoid arp requests packets from being sent, you can manually add an arp entry:  
-`arp -s _ipaddr_ _macaddr_`
+* `arp -s _ipaddr_ _macaddr_`  
 change the _ipaddr_ and _macaddr_ to the destinations IP address and MAC address.
