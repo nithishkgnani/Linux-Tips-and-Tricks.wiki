@@ -2,11 +2,11 @@ _**Warning:**_ Do not try any of these unless you know what exactly you intend t
 
 ## ARP
 
-### manipulating ARP timeout
+### manipulating ARP timeout  
 * To see what your current ARP timeout is (default is 60 seconds)
-`cat /proc/sys/net/ipv4/neigh/ethX/gc_stale_time`
-* To change the ARP timeout
-`echo _timeout_ > /proc/sys/net/ipv4/neigh/_ethX_/gc_stale_time`
+`cat /proc/sys/net/ipv4/neigh/ethX/gc_stale_time`  
+* To change the ARP timeout  
+`echo _timeout_ > /proc/sys/net/ipv4/neigh/_ethX_/gc_stale_time`  
 Here _timeout_ is the new value (in seconds)of ARP timeout. Change the _ethX_ to your interface's name.
 
 ### Static ARP table entries
