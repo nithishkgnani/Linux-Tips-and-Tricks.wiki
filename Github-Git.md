@@ -1,4 +1,4 @@
-If the problem is "main and master are entirely different commit histories.", the following will work
+##### If the problem is "main and master are entirely different commit histories.", the following will work
 ```
 git checkout master   
 git branch main master -f    
