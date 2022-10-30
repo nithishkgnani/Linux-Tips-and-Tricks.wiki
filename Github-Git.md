@@ -7,3 +7,13 @@
       git push origin main -f 
 [source](https://stackoverflow.com/a/66527784)
 
+* Make an existing non-empty directory into a Git working directory and push files to a remote repository
+
+      cd <localdir>
+      git init
+      git add .
+      git commit -m 'message'
+      git remote add origin <url>
+      git push -u origin master
+[source](https://stackoverflow.com/a/3311824)
+
