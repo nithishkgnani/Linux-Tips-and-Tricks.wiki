@@ -1,3 +1,4 @@
+### Hosting on github.io
 Once your website made using Hugo, is ready and you have tested in local host, to host it on GitHub pages:
 1. Create an empty repository named _<USERNAME>.github.io_
 2. `cd <mysite> #(note: here should be 'cd' + the full path to <mysite>)`  # here <mysite> is your website name created using Hugo
