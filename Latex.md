@@ -24,3 +24,4 @@ Map Symbol: \faMapMarker
     \includegraphics[width=50mm]{example-image-a}};
 \end{tikzpicture}
 ```
+[Source](https://tex.stackexchange.com/a/377083)
