@@ -1,7 +1,12 @@
 ## SSH
 
+#### Run multiple commands in one ssh command
+- For running commands sequentially,
+`ssh user@RemoteSystemIP "Command1 && Command 2"`
+- For running commands simultaneously,
+`ssh user@RemoteSystemIP "Command1 & Command 2"`
 
-#### WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!"
+#### WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!
 _Note: If you think your systems are under attack, this solution is not for you !_  
 If you changed or reinstalled the OS on your remote system, it can still retain its IP address.
 If you try to connect to it using SSH or try a file transfer using SCP, 
