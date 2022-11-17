@@ -2,9 +2,9 @@
 
 #### Run multiple commands in one ssh command
 - For running commands sequentially,
-`ssh user@RemoteSystemIP "Command1 && Command 2"`
+`ssh user@RemoteSystemIP "Command1 && Command2"`
 - For running commands simultaneously,
-`ssh user@RemoteSystemIP "Command1 & Command 2"`
+`ssh user@RemoteSystemIP "Command1 & Command2"`
 
 #### WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!
 _Note: If you think your systems are under attack, this solution is not for you !_  
