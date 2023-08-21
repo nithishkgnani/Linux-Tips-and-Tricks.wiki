@@ -1,6 +1,8 @@
 **Welcome to the Linux-Tips-and-Tricks wiki!**  
 A collection of tips, tricks, solutions, hacks that may or may not be easily found online otherwise.
 
+**_Note:_** This Wiki is rarely updated and was created for experimenting Wiki. Check the main repository (code tab) instead. It is fairly indexed.
+
 ## Contents:
 ### [Linux commands collection](https://github.com/nithishkgnani/Linux-Tips-and-Tricks/wiki/linux-commands-collection#)
 * [Terminal commands for general information](https://github.com/nithishkgnani/Linux-Tips-and-Tricks/wiki/linux-commands-collection#terminal-commands-for-general-information)
